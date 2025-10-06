@@ -1,0 +1,26 @@
+{
+  "name": "rki-falldefinition-dmn-system",
+  "version": "1.1.0",
+  "description": "System to model RKI Falldefinitionen using DMN 1.3 and convert to Word documents",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/**/*.test.js",
+    "convert": "node src/cli.js"
+  },
+  "keywords": [
+    "RKI",
+    "Falldefinition",
+    "DMN",
+    "case-definition",
+    "decision-model"
+  ],
+  "dependencies": {
+    "dmn-js": "^17.4.0",
+    "dmn-moddle": "^11.0.0",
+    "docx": "^9.0.3",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {}
+}
